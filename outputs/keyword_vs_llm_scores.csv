@@ -1,0 +1,17 @@
+Candidate,Job,LLM Score,Keyword Score,Difference
+Arun Kumar,Python Developer,55,43,12
+Arun Kumar,Data Analyst,45,29,16
+Priya Sharma,Python Developer,20,14,6
+Priya Sharma,Data Analyst,78,71,7
+Rahul Verma,Python Developer,72,57,15
+Rahul Verma,Data Analyst,30,14,16
+Sneha Patel,Python Developer,30,14,16
+Sneha Patel,Data Analyst,30,14,16
+Karthik Raj,Python Developer,55,14,41
+Karthik Raj,Data Analyst,30,14,16
+Divya Nair,Python Developer,30,29,1
+Divya Nair,Data Analyst,60,57,3
+Vikram Singh,Python Developer,35,14,21
+Vikram Singh,Data Analyst,30,14,16
+Meena Joseph,Python Developer,20,0,20
+Meena Joseph,Data Analyst,5,0,5

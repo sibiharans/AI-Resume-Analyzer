@@ -1,0 +1,6 @@
+Name: Divya Nair
+Email: divya@example.com
+Skills: Excel, Python, SQL
+Experience: 1 year
+Education: B.Sc Statistics
+Strengths: Analytical thinking, reporting

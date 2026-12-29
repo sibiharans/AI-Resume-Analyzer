@@ -1,0 +1,149 @@
+{
+    "resume_01.pdf": {
+        "candidate_name": "Arun Kumar",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning",
+            "Pandas"
+        ],
+        "years_of_experience": 3,
+        "education": [
+            "B.Tech Computer Science"
+        ],
+        "strengths": [
+            "Problem solving",
+            "teamwork"
+        ],
+        "gaps": []
+    },
+    "resume_02.txt": {
+        "candidate_name": "Priya Sharma",
+        "skills": [
+            "Excel",
+            "SQL",
+            "Power BI",
+            "Tableau"
+        ],
+        "years_of_experience": 4,
+        "education": [
+            "MBA Analytics"
+        ],
+        "strengths": [
+            "Data visualization",
+            "communication"
+        ],
+        "gaps": [
+            "Phone number",
+            "Work experience details",
+            "Certifications",
+            "Address"
+        ]
+    },
+    "resume_03.pdf": {
+        "candidate_name": "Rahul Verma",
+        "skills": [
+            "Python",
+            "Django",
+            "Flask",
+            "REST API"
+        ],
+        "years_of_experience": 5,
+        "education": [
+            "B.E. Information Technology"
+        ],
+        "strengths": [
+            "Backend development",
+            "debugging"
+        ],
+        "gaps": []
+    },
+    "resume_04.txt": {
+        "candidate_name": "Sneha Patel",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "MySQL"
+        ],
+        "years_of_experience": 2,
+        "education": [
+            "B.Tech Information Technology"
+        ],
+        "strengths": [
+            "Coding",
+            "teamwork"
+        ],
+        "gaps": []
+    },
+    "resume_05.pdf": {
+        "candidate_name": "Karthik Raj",
+        "skills": [
+            "Python",
+            "Deep Learning",
+            "TensorFlow",
+            "NLP"
+        ],
+        "years_of_experience": 6,
+        "education": [
+            "M.Tech Artificial Intelligence"
+        ],
+        "strengths": [
+            "Research",
+            "model development"
+        ],
+        "gaps": []
+    },
+    "resume_06.txt": {
+        "candidate_name": "Divya Nair",
+        "skills": [
+            "Excel",
+            "Python",
+            "SQL"
+        ],
+        "years_of_experience": 1,
+        "education": [
+            "B.Sc Statistics"
+        ],
+        "strengths": [
+            "Analytical thinking",
+            "reporting"
+        ],
+        "gaps": []
+    },
+    "resume_07.pdf": {
+        "candidate_name": "Vikram Singh",
+        "skills": [
+            "AWS",
+            "Docker",
+            "Kubernetes",
+            "Python"
+        ],
+        "years_of_experience": 7,
+        "education": [
+            "B.Tech Computer Science"
+        ],
+        "strengths": [
+            "Cloud computing",
+            "leadership"
+        ],
+        "gaps": []
+    },
+    "resume_08.txt": {
+        "candidate_name": "Meena Joseph",
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React"
+        ],
+        "years_of_experience": 3,
+        "education": [
+            "BCA"
+        ],
+        "strengths": [
+            "Frontend development",
+            "creativity"
+        ],
+        "gaps": []
+    }
+}

@@ -1,0 +1,6 @@
+Name: Meena Joseph
+Email: meena@example.com
+Skills: HTML, CSS, JavaScript, React
+Experience: 3 years
+Education: BCA
+Strengths: Frontend development, creativity
