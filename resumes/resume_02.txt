@@ -1,0 +1,6 @@
+Name: Priya Sharma
+Email: priya@example.com
+Skills: Excel, SQL, Power BI, Tableau
+Experience: 4 years
+Education: MBA Analytics
+Strengths: Data visualization, communication

@@ -1,0 +1,17 @@
+Candidate,Job,Run 1,Run 2,Difference,Consistent
+Arun Kumar,Python Developer,60,60,0,True
+Arun Kumar,Data Analyst,40,40,0,True
+Priya Sharma,Python Developer,20,20,0,True
+Priya Sharma,Data Analyst,80,78,2,False
+Rahul Verma,Python Developer,75,70,5,False
+Rahul Verma,Data Analyst,30,20,10,False
+Sneha Patel,Python Developer,30,30,0,True
+Sneha Patel,Data Analyst,30,20,10,False
+Karthik Raj,Python Developer,35,40,5,False
+Karthik Raj,Data Analyst,35,38,3,False
+Divya Nair,Python Developer,30,30,0,True
+Divya Nair,Data Analyst,45,45,0,True
+Vikram Singh,Python Developer,40,30,10,False
+Vikram Singh,Data Analyst,25,30,5,False
+Meena Joseph,Python Developer,20,20,0,True
+Meena Joseph,Data Analyst,5,5,0,True

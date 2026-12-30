@@ -1,0 +1,6 @@
+Name: Sneha Patel
+Email: sneha@example.com
+Skills: Java, Spring Boot, MySQL
+Experience: 2 years
+Education: B.Tech Information Technology
+Strengths: Coding, teamwork
